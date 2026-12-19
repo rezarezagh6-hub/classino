@@ -1,0 +1,28 @@
+public/index.html
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>کلاسینو | کلاس مجازی</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <h1>کلاسینو</h1><p>کلاس مجازی شما</p>
+    <section id="login" class="panel">
+      <label>نام و نام خانوادگی<input id="name" placeholder="نام شما"></label>
+      <label>کد کلاس<input id="code" placeholder="کد کلاس"></label>
+      <label>رمز معلم (فقط معلم)<input id="teacherPassword" type="password" placeholder="اختیاری"></label>
+      <button id="join">ورود به کلاس</button><p id="error"></p>
+    </section>
+    <section id="classroom" class="panel" hidden>
+      <h2>کلاس زنده</h2>
+      <div class="tools"><button id="lock" hidden>قفل / بازکردن گفت‌وگو</button>
+      <label class="upload">ارسال فایل برای کلاس<input id="file" type="file" accept=".pdf,image/*,.ppt,.pptx"></label></div>
+      <div id="files"></div>
+      <canvas id="board" width="900" height="420"></canvas>
+      <div class="chat"><div id="messages"></div><input id="message" placeholder="پیام شما"><button id="send">ارسال</button></div>
+      <p class="note">این نسخه آزمایشی است؛ پخش زنده دوربین هنوز پیاده‌سازی نشده است.</p>
+    </section>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
